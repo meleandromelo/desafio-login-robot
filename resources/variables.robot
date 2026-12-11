@@ -9,13 +9,13 @@ ${INPUT_PASSWORD}      //input[@name='password']
 ${BUTTON_SUBMIT}       //button[@id='submit']
 
 ${MESSAGE_SUCCESS}
-...    //div[contains(.,'Logged In Successfully')]
+...    //h1[normalize-space(.)='Logged In Successfully']
 
 ${MESSAGE_USERNAME_ERROR}
-...    //div[contains(.,'Your username is invalid!')]
+...    //div[@id='error' and normalize-space(.)='Your username is invalid!']
 
 ${MESSAGE_PASSWORD_ERROR}
-...    //div[contains(.,'Your password is invalid!')]
+...    //div[@id='error' and normalize-space(.)='Your password is invalid!']
 
 # Dados
 ${USERNAME_VALIDO}      student
